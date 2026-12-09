@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: ntnda-qt-viewer
-  version: "0.0.5"
+  version: "0.0.6"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/ntnda_qt_viewer-${{ version }}.tar.gz
-  sha256: b2a714772b0fc4e20c0b69672b220b14ead38728fa1cc1723343db44e2a9e4ab
+  sha256: eeb79e2844f6e9124b7c942a6d7580fdd2947eaa0f55fdb44319be79c40f9b94
 
 build:
   number: 0
